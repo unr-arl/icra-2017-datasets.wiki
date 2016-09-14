@@ -5,6 +5,7 @@ This page provides data sets collected on-board a Micro Aerial Vehicle(MAV) duri
 We also provide ground truth results as well for comparison purposes.
 
 Data sets:
+
 These data sets contain stereo images, synchronized IMU measurements, odometry, occupancy map and corresponding visualizations for each of the planning steps. Provided data sets were collected using an on-board computer running Ubuntu 14.04 and ROS Jade. A list of rosbag published topics and their brief description is  provided below: 
 
 /cam0/image_raw
@@ -49,5 +50,6 @@ These data sets contain stereo images, synchronized IMU measurements, odometry, 
 The data sets can be viewed in rviz using the provided rviz configuration file. (link)
 
 Ground Truth:
+
 For comparison purposes ground truth is provided as well. Images were collected using a handheld stereo camera of the experiment space. Each image was annotated with position information using VICON motion tracking system. The annotated images were processed using pix4D software to generate a 3D-reconstruction of the experiment space.
             
