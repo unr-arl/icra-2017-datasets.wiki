@@ -2,7 +2,7 @@ This page provides data sets collected on-board a Micro Aerial Vehicle(MAV) duri
 
 "ICRA 2017 Final Paper name"
 
-These data sets contain stereo images, synchronized IMU measurements, odometry, occupancy map and corresponding visualizations necessary for each of the planning steps. Provided data sets were collected using an on-board computer running Ubuntu 14.04 and ROS Jade. A list of rosbag published topics and their brief description is  provided below: 
+These data sets contain stereo images, synchronized IMU measurements, odometry, occupancy map and corresponding visualizations for each of the planning steps. Provided data sets were collected using an on-board computer running Ubuntu 14.04 and ROS Jade. A list of rosbag published topics and their brief description is  provided below: 
 
 /cam0/image_raw                                                     
 /cam1/image_raw
