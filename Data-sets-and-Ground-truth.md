@@ -49,14 +49,16 @@ These data sets contain stereo images, synchronized IMU measurements, odometry, 
 
 The data sets can be viewed in rviz using the provided rviz configuration file. (link)
 
-Ground Truth:
+**Ground Truth:**
 
 For comparison purposes ground truth is provided as well. Images were collected using a handheld stereo camera of the experiment space. Each image was annotated with position information using VICON motion tracking system. The annotated images were processed using pix4D software to generate a 3D-reconstruction of the experiment space.
 
-Micro Aerial Vehicle:
+
+**Micro Aerial Vehicle:**
+
 The proposed framework was tested on-board two custom built hexa-copters.
 
-Hexa-copter 1:
+**Hexa-copter 1:**
 
 Frame and propulsion:    DJI Flamewheel F550 wiht E310 propulsion system.
 
@@ -67,7 +69,7 @@ High level control unit: Intel NUCi7RYH
 Visual/Inertial unit:    VI-Sensor (http://wiki.ros.org/vi_sensor)
 
 
-Hexa-copter 2:
+**Hexa-copter 2:**
 
 Frame and propulsion:    Totem Q450 with Tiger-motors MN2206 propulsion. 
 
