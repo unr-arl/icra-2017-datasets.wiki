@@ -8,7 +8,8 @@ We also provide ground truth results as well for comparison purposes.
 
 These data sets contain stereo images, synchronized IMU measurements, odometry, occupancy map and corresponding visualizations for each of the planning steps. Provided data sets were collected using an on-board computer running Ubuntu 14.04 and ROS Jade. A list of rosbag published topics and their brief description is  provided below: 
 
-/cam0/image_raw
+/cam0/image_raw 
+
 /cam1/image_raw
  - Left and Right Camera Images
 
