@@ -4,7 +4,7 @@ This page provides data sets collected on-board a Micro Aerial Vehicle(MAV) duri
 
 We also provide ground truth results as well for comparison purposes.
 
-**Data sets:**
+**Datasets:**
 
 These data sets contain stereo images, synchronized IMU measurements, odometry, occupancy map and corresponding visualizations for each of the planning steps. Provided data sets were collected using an on-board computer running Ubuntu 14.04 and ROS Jade. A list of rosbag published topics and their brief description is  provided below: 
 
@@ -70,7 +70,7 @@ Low level control unit:  Pixhawk
 High level control unit: Intel NUCi7RYH
 
 Visual/Inertial unit:    VI-Sensor (http://wiki.ros.org/vi_sensor)
-
+![](https://github.com/unr-arl/icra-2017-datasets/blob/master/vi_hexa_labelled.jpg)
 
 **Hexa-copter 2:**
 
