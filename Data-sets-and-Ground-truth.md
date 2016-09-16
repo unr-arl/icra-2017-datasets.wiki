@@ -81,3 +81,4 @@ Low level control unit:  Pixhawk
 High level control unit: Intel NUCi7RYH
 
 Visual/Inertial unit:    Zed Stereo Camera and CH Robotics UM7-LT Orientation Sensor
+![](https://github.com/unr-arl/icra-2017-datasets/blob/master/mini_hexa_labelled.jpg)
