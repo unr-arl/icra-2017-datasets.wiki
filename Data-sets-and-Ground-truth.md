@@ -1,6 +1,6 @@
 This page provides data sets collected on-board a Micro Aerial Vehicle(MAV) during the experiments performed and published in:
 
-"ICRA 2017 Final Paper name"
+"Uncertainity-aware Receding Horizon Exploration and Mapping using Aerial Robots"
 
 We also provide ground truth results as well for comparison purposes.
 
