@@ -1,3 +1,1 @@
-Welcome to the icra-2017-datasets wiki!
-
-This repository contains datasets collected during the experiments performed during 
+Welcome to wiki for the repository containing datasets collected during the on-board experiments performed for  
