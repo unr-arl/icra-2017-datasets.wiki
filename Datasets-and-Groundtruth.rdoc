@@ -1,4 +1,4 @@
-This page provides data sets collected on-board a Micro Aerial Vehicle(MAV) during the experiments performed and published in:
+This page provides datasets collected on-board a Micro Aerial Vehicle(MAV) during the experiments performed and published in:
 
 "Uncertainity-aware Receding Horizon Exploration and Mapping using Aerial Robots"
 
@@ -6,7 +6,7 @@ We also provide ground truth results as well for comparison purposes.
 
 **Datasets:**
 
-These data sets contain stereo images, synchronized IMU measurements, odometry, occupancy map and corresponding visualizations for each of the planning steps. Provided data sets were collected using an on-board computer running Ubuntu 14.04 and ROS Jade. A list of rosbag published topics and their brief description is  provided below: 
+These datasets contain stereo images, synchronized IMU measurements, odometry, occupancy map and corresponding visualizations for each of the planning steps. Provided datasets were collected using an on-board computer running Ubuntu 14.04 and ROS Jade. A list of rosbag published topics and their brief description is  provided below: 
 
 /cam0/image_raw 
 
@@ -55,6 +55,6 @@ These data sets contain stereo images, synchronized IMU measurements, odometry, 
 
 
 
-**Ground Truth:**
+**Groundtruth:**
 
-For comparison purposes ground truth is provided as well. Images were collected using a handheld stereo camera of the experiment space. Each image was annotated with position information using VICON motion tracking system. The annotated images were processed using pix4D software to generate a 3D-reconstruction of the experiment space.
+For comparison purposes groundtruth is provided as well. Images were collected using a handheld stereo camera of the experiment space. Each image was annotated with position information using VICON motion tracking system. The annotated images were processed using pix4D software to generate a 3D-reconstruction of the experiment space.
