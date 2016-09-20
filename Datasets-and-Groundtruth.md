@@ -2,13 +2,13 @@ This page provides datasets collected on-board a Micro Aerial Vehicle(MAV) durin
 
 "Uncertainity-aware Receding Horizon Exploration and Mapping using Aerial Robots"
 
-We also provide ground truth results as well for comparison purposes.
+We also provide offline post-processed results for comparison purposes.
 
 *Datasets:*
 
 * [Download the dataset following this link](https://www.cse.unr.edu/~kalexis/datasets/icra2017-datasets/mav_Concatenated.bag)
 
-These datasets contain stereo images, synchronized IMU measurements, odometry, occupancy map and corresponding visualizations for each of the planning steps. Provided datasets were collected using an on-board computer running Ubuntu 14.04 and ROS Jade. A list of rosbag published topics and their brief description is  provided below: 
+These datasets contain stereo images, synchronized IMU measurements, odometry, occupancy map and corresponding visualizations for each of the planning steps. The provided datasets were collected during the flight experiments of our robot using an on-board computer running Ubuntu 14.04 and ROS Jade. A list of rosbag published topics and their brief description is  provided below: 
 
 /cam0/image_raw 
 
@@ -57,6 +57,8 @@ These datasets contain stereo images, synchronized IMU measurements, odometry, o
 
 
 
-*Groundtruth:*
+*Offline results*
 
-For comparison purposes groundtruth is provided as well. Images were collected using a handheld stereo camera of the experiment space. Each image was annotated with position information using VICON motion tracking system. The annotated images were processed using pix4D software to generate a 3D-reconstruction of the experiment space.
+For comparison purposes offline postprocessed results are also provided. The relevant images were collected using a handheld HD camera capturing the experiment environment from many different views and sufficient overal. Each image was annotated with position information using VICON motion tracking system. The annotated images were processed using the Pix4D software to generate a 3D-reconstruction of the experiment space.
+
+* [Download the postprocessed result following this link](https://www.cse.unr.edu/~kalexis/datasets/icra2017-datasets/pix4d/arena_reconstruction_9112016_group1_densified_point_cloud.ply)
