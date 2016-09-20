@@ -6,7 +6,7 @@ We also provide ground truth results as well for comparison purposes.
 
 *Datasets:*
 
-* **[Download the dataset following this link](https://www.cse.unr.edu/~kalexis/datasets/icra2017-datasets/mav_Concatenated.bag)**
+[Download the dataset following this link](https://www.cse.unr.edu/~kalexis/datasets/icra2017-datasets/mav_Concatenated.bag)
 
 These datasets contain stereo images, synchronized IMU measurements, odometry, occupancy map and corresponding visualizations for each of the planning steps. Provided datasets were collected using an on-board computer running Ubuntu 14.04 and ROS Jade. A list of rosbag published topics and their brief description is  provided below: 
 
