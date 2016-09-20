@@ -5,4 +5,4 @@ Information regarding data topics inside datasets, custom built robot platforms 
 
 * [Christos Papachristos](mailto:cpapachristos@unr.edu)
 * [Shehryar Khattak](mailto:shehryar@nevada.unr.edu)
-* [Kostas Alexis](mailto:https://www.google.com)
+* [Kostas Alexis](mailto:kalexis@unr.edu)
